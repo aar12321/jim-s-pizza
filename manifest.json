@@ -1,0 +1,37 @@
+{
+  "business": "Jim's Pizza",
+  "vertical": "misc",
+  "category": "Pizza / subs",
+  "city": "Worcester MA",
+  "slug": "jim-s-pizza",
+  "art_direction": "Steel blue trades look; trustworthy industrial sans",
+  "theme_key": "steel-blue",
+  "layout_variant": 1,
+  "colors": {
+    "ink": "#121820",
+    "paper": "#F5F7FA",
+    "accent": "#2B6CB0",
+    "secondary": "#ED8936"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(508) 757-6040",
+    "address": "98 Belmont St, Worcester MA 01605",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
